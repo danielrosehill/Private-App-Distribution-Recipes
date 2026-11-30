@@ -74,8 +74,8 @@ app you build. Options, from least to most permissive:
 - Turn off **"Scan apps with Play Protect"** entirely (Play Store → profile → Play Protect →
   settings).
 
-As far as I know there is no per-installer allowlist ("trust Droid-ify, scan everything else"). The
-choice is per-app approval or turning scanning off.
+There is no per-installer allowlist ("trust Droid-ify, scan everything else"). The choice is
+per-app approval or turning scanning off.
 
 ### Sharing with a household member
 
