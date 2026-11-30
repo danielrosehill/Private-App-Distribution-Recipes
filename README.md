@@ -57,6 +57,8 @@ to run.
 5. **Sign with a real release key from day one.** Android refuses an update signed with a different
    key, and debug keys differ per machine. Keep the key in a password manager and in CI secrets.
 
+Blog post version: [Shipping your own private apps without an app store](https://blog.danielrosehill.com/posts/private-app-distribution-fdroid-apt-snf53t).
+
 ## Contents
 
 - [`android-fdroid-repos.md`](android-fdroid-repos.md): hosting F-Droid repos, Droid-ify setup,
